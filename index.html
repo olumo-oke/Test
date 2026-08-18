@@ -1,0 +1,1001 @@
+<!DOCTYPE html> <html lang="en"> <head>     <meta charset="utf-8">     <title>Global Immigration Service</title>     <meta content="width=device-width, initial-scale=1.0" name="viewport">     <meta content="" name="keywords">     <meta content="" name="description">      <!-- Google Web Fonts -->     <link rel="preconnect" href="https://fonts.googleapis.com/">     <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700\&family=Poppins:wght@200;300;400;500;600\&display=swap" rel="stylesheet">      <!-- Icon Font Stylesheet -->     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" />     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">      <!-- Libraries Stylesheet -->     <link href="https://www.globalimmigrationservices.co.uk/lib/animate/animate.min.css" rel="stylesheet">     <link href="https://www.globalimmigrationservices.co.uk/lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">       <!-- Customized Bootstrap Stylesheet -->     <link href="https://www.globalimmigrationservices.co.uk/css/bootstrap.min.css" rel="stylesheet">      <!-- Template Stylesheet -->     <link href="https://www.globalimmigrationservices.co.uk/css/style.css" rel="stylesheet">     <style>         .avatar-initials {             /\* Customizable properties \*/             background: linear-gradient(135deg, #3f51b5, #2196f3); /\* Gradient example \*/             text-shadow: 0 2px 4px rgba(0,0,0,0.2);             box-shadow: 0 4px 8px rgba(0,0,0,0.1);         }          .testimonial-item {             background: #fff;             border-radius: 10px;             box-shadow: 0 0 30px rgba(0, 0, 0, 0.05);             padding: 30px;             height: 100%;             transition: 0.5s;         }              .testimonial-item:hover {                 transform: translateY(-10px);                 box-shadow: 0 0 30px rgba(0, 0, 0, 0.1);             }          .testimonial-content {             border-left: 3px solid var(--primary);             position: relative;         }          .sub-style {             position: relative;             display: inline-block;         }              .sub-style::before {                 position: absolute;                 content: "";                 width: 45px;                 height: 2px;                 top: 50%;                 left: -55px;                 margin-top: -1px;                 background: var(--primary);             }              .sub-style::after {                 position: absolute;                 content: "";                 width: 45px;                 height: 2px;                 top: 50%;                 right: -55px;                 margin-top: -1px;                 background: var(--primary);             }     </style>  
+<style>
+:root { --bs-primary:#003a66; --bs-secondary:#018ffc; }
+body { margin:0; }
+img { max-width:100%; }
+</style>
+
+<style>
+/*** Spinner Start ***/
+/*** Spinner ***/
+#spinner {
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .5s ease-out, visibility 0s linear .5s;
+    z-index: 99999;
+}
+
+#spinner.show {
+    transition: opacity .5s ease-out, visibility 0s linear 0s;
+    visibility: visible;
+    opacity: 1;
+}
+/*** Spinner End ***/
+
+.back-to-top {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+    display: flex;
+    width: 45px;
+    height: 45px;
+    align-items: center;
+    justify-content: center;
+    transition: 0.5s;
+    z-index: 99;
+}
+
+/*** Button Start ***/
+.btn {
+    font-weight: 600;
+    transition: .5s;
+}
+
+.btn-square {
+    width: 32px;
+    height: 32px;
+}
+
+.btn-sm-square {
+    width: 34px;
+    height: 34px;
+}
+
+.btn-md-square {
+    width: 44px;
+    height: 44px;
+}
+
+.btn-lg-square {
+    width: 56px;
+    height: 56px;
+}
+
+.btn-square,
+.btn-sm-square,
+.btn-md-square,
+.btn-lg-square {
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: normal;
+    border-radius: 50%;
+}
+
+.btn.btn-primary {
+    background: var(--bs-secondary) !important;
+    color: var(--bs-white) !important;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    transition: 0.5s;
+}
+
+.btn.btn.btn-primary:hover {
+    background: var(--bs-primary) !important;
+    color: var(--bs-secondary);
+    border: 1px solid var(--bs-secondary);
+}
+
+.btn.btn-secondary {
+    background: transparent;
+    color: var(--bs-secondary);
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    border: none;
+    transition: 0.5s;
+}
+
+.btn.btn-secondary:hover {
+    color: var(--bs-primary) !important;
+}
+
+
+/*** Section Title Start ***/
+.section-title {
+    max-width: 900px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.section-title .sub-style {
+    position: relative;
+    display: inline-block;
+    text-transform: uppercase;
+    color: var(--bs-primary);
+}
+
+.section-title .sub-style::before {
+    content: "";
+    width: 100px;
+    position: absolute;
+    bottom: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    margin-bottom: -6px;
+    margin-left: -100px;
+    border: 1px solid var(--bs-secondary) !important;
+}
+
+.section-title .sub-style::after {
+    content: "";
+    width: 50px;
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    margin-top: -8px;
+    margin-left: -50px;
+    border: 1px solid var(--bs-primary) !important;
+}
+
+.sub-title {
+    position: relative;
+    display: inline-block;
+    text-transform: uppercase;
+    color: var(--bs-primary);
+}
+
+.sub-title::before {
+    content: "";
+    width: 100px;
+    position: absolute;
+    bottom: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    margin-bottom: -8px;
+    margin-right: -100px;
+    border: 1px solid var(--bs-secondary) !important;
+}
+
+.sub-title::after {
+    content: "";
+    width: 50px;
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    margin-top: -6px;
+    margin-right: -50px;
+    border: 1px solid var(--bs-primary) !important;
+}
+
+
+/*** Topbar Start ***/
+.fixed-top .container {
+    transition: 0.5s;
+}
+
+.topbar {
+    padding: 2px 10px 2px 20px;
+    background: var(--bs-primary) !important;
+}
+
+.topbar a,
+.topbar a i {
+    transition: 0.5s;
+}
+
+.topbar a:hover,
+.topbar a i:hover {
+    color: var(--bs-secondary) !important;
+}
+
+
+@media (max-width: 768px) {
+    .topbar {
+        display: none;    
+    }
+}
+/*** Topbar End ***/
+
+
+/*** Navbar ***/
+.navbar-light .navbar-nav .nav-link {
+    font-family: 'Poppins', sans-serif;
+    position: relative;
+    margin-right: 25px;
+    padding: 35px 0;
+    color: var(--bs-primary) !important;
+    font-size: 17px;
+    font-weight: 400;
+    outline: none;
+    transition: .5s;
+}
+
+.sticky-top .navbar-light .navbar-nav .nav-link {
+    padding: 20px 0;
+    color: var(--bs-primary) !important;
+}
+
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .nav-link.active {
+    color: var(--bs-secondary) !important;
+}
+
+.navbar-light .navbar-brand img {
+    max-height: 60px;
+    transition: .5s;
+}
+
+.sticky-top .navbar-light .navbar-brand img {
+    max-height: 45px;
+}
+
+.navbar .dropdown-toggle::after {
+    border: none;
+    content: "\f107";
+    font-family: "Font Awesome 5 Free";
+    font-weight: 600;
+    vertical-align: middle;
+}
+
+@media (min-width: 1200px) {
+    .navbar .nav-item .dropdown-menu {
+        display: block;
+        visibility: hidden;
+        top: 100%;
+        transform: rotateX(-75deg);
+        transform-origin: 0% 0%;
+        border: 0;
+        border-radius: 10px;
+        transition: .5s;
+        opacity: 0;
+    }
+}
+
+.dropdown .dropdown-menu a:hover {
+    background: var(--bs-primary);
+    color: var(--bs-secondary);
+}
+
+.navbar .nav-item:hover .dropdown-menu {
+    transform: rotateX(0deg);
+    visibility: visible;
+    background: var(--bs-light) !important;
+    transition: .5s;
+    opacity: 1;
+}
+
+@media (max-width: 991.98px) {
+    .sticky-top {
+        position: relative;
+        background: var(--bs-white);
+    }
+
+    .navbar.navbar-expand-lg .navbar-toggler {
+        padding: 10px 20px;
+        border: 1px solid var(--bs-primary) !important;
+        color: var(--bs-primary);
+    }
+
+    .navbar-light .navbar-collapse {
+        margin-top: 15px;
+        border-top: 1px solid #DDDDDD;
+    }
+
+    .navbar-light .navbar-nav .nav-link,
+    .sticky-top .navbar-light .navbar-nav .nav-link {
+        padding: 10px 0;
+        margin-left: 0;
+        color: var(--bs-dark) !important;
+    }
+
+    .navbar-light .navbar-brand img {
+        max-height: 45px;
+    }
+}
+
+@media (min-width: 991.98px) {
+    .sticky-top .navbar-light {
+        background: var(--bs-light) !important;
+    }
+
+    /*** Top and Bottom borders go out ***/
+    .navbar-light .navbar-nav .nav-link:after,
+    .navbar-light .navbar-nav .nav-link::before {
+        position: absolute;
+        content: "";
+        top: 30px;
+        bottom: 30px;
+        left: 0px;
+        width: 100%;
+        height: 2px;
+        background: var(--bs-primary);
+        opacity: 0;
+        transition: all 0.5s;
+    }
+
+    .navbar-light .navbar-nav .nav-link:before {
+        bottom: auto;
+    }
+
+    .navbar-light .navbar-nav .nav-link:after {
+        top: auto;
+    }
+
+    .navbar-light .navbar-nav .nav-link:hover:before,
+    .navbar-light .navbar-nav .nav-link.active:before {
+        top: 20px;
+        opacity: 1;
+    }
+
+    .navbar-light .navbar-nav .nav-link:hover::after,
+    .navbar-light .navbar-nav .nav-link.active::after {
+        bottom: 20px;
+        opacity: 1;
+    }
+}
+
+#searchModal .modal-content {
+    background: rgba(240, 245, 251, 0.5);
+}
+/*** Navbar End ***/
+
+
+/*** Single Page Hero Header Start ***/
+.bg-breadcrumb {
+    background: linear-gradient(rgba(0, 58, 102, 0.9), rgba(0, 58, 102, 0.8)), url(img/breadcrumb.png);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: initial;
+    background-size: cover;
+    padding: 100px 0 60px 0;
+}
+/*** Single Page Hero Header End ***/
+
+
+/*** Carousel Hero Header Start ***/
+.carousel-header .carousel-control-prev .carousel-control-prev-icon,
+.carousel-header .carousel-control-next .carousel-control-next-icon {
+    width: 4rem;
+    height: 4rem;
+    margin-left: -60px;
+    border-radius: 50%;
+    background-size: 60% 60%;
+    transition: 0.5s;
+}
+
+.carousel-header .carousel-control-next .carousel-control-next-icon {
+    margin-left: 0;
+    margin-right: -60px;
+}
+
+.carousel-header .carousel .carousel-indicators {
+    padding-bottom: 0;
+    transition: 0.5s;
+}
+
+
+.carousel-header .carousel .carousel-indicators li,
+.carousel-header .carousel .carousel-indicators li,
+.carousel-header .carousel .carousel-indicators li {
+    width: 8px;
+    height: 8px;
+    border: 8px solid var(--bs-primary);
+    border-radius: 50%;
+    margin-right: 30px;
+    transition: 0.5s;
+}
+
+.carousel-header .carousel .carousel-indicators li.active {
+    width: 8px;
+    height: 8px;
+    border: 8px solid var(--bs-secondary);
+}
+
+.carousel-header .carousel-inner .carousel-item {
+    position: relative;
+    min-height: 100vh 
+}
+
+.carousel-header .carousel-inner .carousel-item img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.carousel-header .carousel-inner .carousel-item .carousel-caption  {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(rgba(0, 0, 0, .6), rgba(0, 0, 0, 0.6));
+    background-size: cover;
+}
+
+
+@media (max-width: 768px) {
+    .carousel-header {
+        height: 700px !important;
+    }
+
+    .carousel-header .carousel-control-prev .carousel-control-prev-icon,
+    .carousel-header .carousel-control-next .carousel-control-next-icon {
+        margin-top: 500px;
+    }
+
+    .carousel-header .carousel-control-prev .carousel-control-prev-icon {
+        margin-left: 0px;
+    }
+
+    .carousel-header .carousel-control-next .carousel-control-next-icon {
+        margin-right: 0px;
+    }
+
+    .carousel-header .carousel .carousel-indicators {
+        padding: 0;
+    }
+}
+/*** Carousel Hero Header End ***/
+
+
+/*** Counter Facts Start ***/
+.counter-facts {
+    background: linear-gradient(rgba(255, 255, 255, .9), rgba(255, 255, 255, 0.8)), url(img/breadcrumb.png);
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+.counter-facts .counter {
+    position: relative;
+    text-align: center;
+    width: 200px;
+    min-height: 215px;
+    padding: 10px 15px;
+    margin: 0 auto;
+    border-radius: 100px;
+    box-shadow: 0 8px 5px rgba(0, 0, 0, 0.2);
+    background: var(--bs-white);
+}
+
+.counter-facts .counter:before {
+    content: "";
+    position: absolute;
+    height: 105px;
+    width: 100%;
+    left: 0;
+    top: 0;
+    border-radius: 10px 10px 0 0;
+    background-color: var(--bs-primary);
+    
+}
+.counter-facts .counter .counter-icon {
+    position: relative;
+    width: 120px;
+    height: 100px;
+    margin: 0 auto 10px;
+    border-radius: 10px 10px 0 0;
+    transform: translateY(-20px);
+    font-size: 50px;
+    line-height: 90px;
+    color: var(--bs-secondary);
+    background: rgba(1, 143, 252, 0.5);
+    clip-path: polygon(0% 0%, 100% 0, 100% 70%, 50% 100%, 0 70%);
+}
+.counter-facts .counter .counter-icon:before {
+    content: "";
+    position: absolute;
+    width: 120px;
+    height: 90px;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 10px 10px 0 0;
+    background: rgba(0, 58, 102, 0.5);
+    z-index: -1;
+    clip-path: polygon(0% 0%, 100% 0, 100% 70%, 50% 100%, 0 70%);
+}
+.counter-facts .counter:hover .counter-icon i {
+    transform: rotate(360deg);
+    transition: all 0.3s ease;
+}
+.counter-facts .counter h3 {
+    color: var(--bs-primary);
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin: 0 0 5px 0;
+}
+.counter-facts .counter .counter-value {
+    font-size: 30px;
+    font-weight: 700;
+    display: block;
+    color: var(--bs-secondary);
+}
+
+@media screen and (max-width: 1200px) {
+    .counter-facts .counter { margin-bottom: 40px; 
+    }
+}
+/*** Counter Facts End ***/
+
+
+/*** service Start ***/
+.service .service-item {
+    position: relative;
+    overflow: hidden;
+}
+
+.service .service-item .service-inner .service-title {
+    position: relative;
+    margin-top: -30px;
+    text-align: center;
+    transition: 0.5s;
+}
+
+.service .service-item .service-inner .service-title .service-content {
+    position: absolute;
+    bottom: -100%; 
+    left: 0;
+    margin-left: 30px;
+    margin-right: 30px;
+    text-align: center;
+    border-radius: 10px;
+    background: var(--bs-primary);
+    opacity: 0;
+    transition: 0.5s;
+}
+
+.service .service-item:hover .service-inner .service-title .service-content {
+    bottom: 0;
+    opacity: 1;
+}
+
+.service .service-item .service-inner .service-title .service-content a h4 {
+    border-bottom: 1px solid rgba(256, 256, 256, .1);
+}
+
+.service .service-item .service-inner .service-title .service-title-name {
+    transition: 0.5s;
+}
+
+.service .service-item:hover .service-inner .service-title .service-title-name {
+    opacity: 0;
+}
+
+.service .service-item .service-inner .service-img {
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.service .service-item .service-inner .service-img::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 0;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, .5);
+    transition: 0.5s;
+    opacity: 0;
+}
+
+.service .service-item:hover .service-inner .service-img::after {
+    height: 100%;
+    opacity: 1;
+}
+
+.service .service-item .service-inner .service-img img {
+    transition: 0.5s;
+}
+
+.service .service-item:hover .service-inner .service-img img {
+    transform: scale(1.3);
+}
+/*** Service End ***/
+
+
+/*** Features Start ***/
+.features .feature-item {
+    position: relative;
+    box-shadow: 0 0 45px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+.features .feature-item::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 0;
+    bottom: 0;
+    left: 0;
+    border-radius: 10px;
+    background: rgba(0, 58, 102, 0.1);
+    z-index: -1;
+    transition: 0.5s;
+}
+
+.features .feature-item:hover::after {
+    height: 100%;
+}
+
+.features .feature-item .feature-icon {
+    width: 120px; 
+    height: 120px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: var(--bs-light);
+    transition: 0.5s;
+}
+
+.features .feature-item:hover .feature-icon {
+    border-radius: 50%;
+    background: var(--bs-white) !important;
+}
+
+.features .feature-item .feature-icon i {
+    transition: 0.5s;
+}
+
+.features .feature-item:hover .feature-icon i {
+    color: var(--bs-secondary) !important;
+    transform: rotate(360deg);
+    transition: all 0.5s ease;
+}
+/*** Features End ***/
+
+
+/*** Country Start ***/
+.country .country-item {
+    position: relative;
+}
+
+.country .country-item::after {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 0;
+    bottom: 0;
+    left: 0;
+    background: rgba(0, 58, 102, 0.7);
+    border-radius: 10px;
+    transition: 0.5s;
+    z-index: 1;
+}
+
+.country .country-item:hover::after {
+    height: 100%;
+}
+
+.country .country-item .country-flag {
+    position: absolute;
+    width: 90px; 
+    height: 90px; 
+    border-radius: 50%;
+    top: -45px; 
+    left: 50%; 
+    transform: translateX(-50%);
+    transition: 0.5s;
+    z-index: 2;
+}
+
+.country .country-item .country-flag img {
+    border: 5px solid var(--bs-white);
+    transition: 0.5s;
+}
+
+.country .country-item:hover .country-flag img {
+    border: 5px solid var(--bs-white);
+    transform: rotate(360deg);
+    transition: all 0.5s ease;
+}
+
+.country .country-item .country-name {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    transition: 0.5s;
+    opacity: 0;
+    z-index: 3;
+}
+
+.country .country-item:hover .country-name {
+    opacity: 1;
+}
+
+.country .country-item img {
+    transition: 0.5s;
+}
+
+.country .country-item:hover img {
+    transform: scale(1.2);
+}
+
+.country .country-item .country-name a.fs-4 {
+    transition: 0.5s;
+}
+
+.country .country-item .country-name a.fs-4:hover {
+    color: var(--bs-secondary) !important;
+}
+/*** Country End ***/
+
+
+/*** testimonial Start ***/
+.testimonial .owl-carousel.testimonial-carousel {
+    position: relative;
+}
+
+.testimonial .owl-carousel.testimonial-carousel .testimonial-item .testimonial-content {
+    position: relative;
+    border-radius: 10px;
+    background: var(--bs-light);
+}
+
+.testimonial .owl-carousel.testimonial-carousel .testimonial-item .testimonial-content::after {
+    position: absolute;
+    content: "";
+    width: 45px;
+    height: 45px;
+    bottom: -20px;
+    left: 30px;
+    transform: rotate(45deg);
+    background: var(--bs-light);
+    z-index: -1;
+}
+
+.testimonial .owl-carousel.testimonial-carousel .owl-nav {
+    position: absolute;
+    top: -60px;
+    right: 0;
+    display: flex;
+    font-size: 40px;
+    color: var(--bs-primary);
+}
+
+.testimonial .owl-carousel.testimonial-carousel .owl-nav .owl-prev {
+    margin-right: 40px;
+}
+
+.testimonial .owl-carousel.testimonial-carousel .owl-nav .owl-prev,
+.testimonial .owl-carousel.testimonial-carousel .owl-nav .owl-next {
+    transition: 0.5s;
+}
+
+.testimonial .owl-carousel.testimonial-carousel .owl-nav .owl-prev:hover,
+.testimonial .owl-carousel.testimonial-carousel .owl-nav .owl-next:hover {
+    color: var(--bs-secondary);
+}
+/*** testimonial end ***/
+
+
+/*** training Start ***/
+.training .training-item .training-inner {
+    position: relative;
+}
+
+.training .training-item .training-inner .training-title-name {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    bottom: 0;
+    left: 0;
+    padding: 20px;
+    border-radius: 10px;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex; 
+    flex-direction: column;
+    justify-content: end;
+    text-align: center;
+    transition: 0.5s;
+}
+
+.training .training-item {
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+.training .training-item:hover .training-inner .training-title-name {
+    background: rgba(0, 58, 102, 0.5);
+}
+
+.training .training-item:hover .training-inner .training-title-name a {
+    opacity: 0;
+}
+
+.training .training-item .training-inner img {
+    transition: 0.5s;
+}
+
+.training .training-item:hover .training-inner img {
+    transform: scale(1.3);
+}
+
+.training .training-item .training-content {
+    position: absolute;
+    width: 100%;
+    bottom: -100%;
+    left: 0;
+    transition: 0.5s;
+}
+
+.training .training-item:hover .training-content {
+    bottom: 0;
+}  
+/*** training End ***/
+
+
+/*** Contact Start ***/
+.contact .office .office-item {
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 0 45px rgba(0, 0, 0, 0.2);
+    background: var(--bs-light);
+    transition: 0.5s;
+}
+
+.contact .office .office-item:hover {
+    box-shadow: 20px 20px 20px rgba(0, 58, 102, 0.3);
+}
+
+.contact .office .office-item .office-img {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.contact .office .office-item .office-img img {
+    transition: 0.5s;
+}
+
+.contact .office .office-item:hover .office-img img {
+    transform: scale(1.3);
+}
+
+.contact .office .office-item .office-content a.text-secondary,
+.contact .office .office-item .office-content a.text-muted {
+    transition: 0.5s;
+}
+
+.contact .office .office-item .office-content a.text-muted:hover {
+    color: var(--bs-secondary) !important;
+}
+
+.contact .office .office-item .office-content a.text-secondary:hover {
+    color: var(--bs-primary) !important;
+}
+/*** Contact End ***/
+
+
+/*** Footer Start ***/
+.footer {
+    background: var(--bs-primary);
+}
+.footer .footer-item a {
+    line-height: 30px;
+    color: var(--bs-white);
+    transition: 0.5s;
+}
+
+.footer .footer-item p {
+    line-height: 30px;
+}
+
+.footer .footer-item a:hover {
+    letter-spacing: 2px;
+    color: var(--bs-secondary);
+}
+
+/*** Footer End ***/
+
+
+/*** copyright Start ***/
+.copyright {
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    background: var(--bs-secondary) !important;
+}
+/*** copyright end ***/
+</style>
+<style>html { scroll-behavior: smooth; }</style>
+</head> <body>      <!-- Spinner Start -->     <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">         <div class="spinner-border text-secondary" style="width: 3rem; height: 3rem;" role="status">             <span class="sr-only">Loading...</span>         </div>     </div>     <!-- Spinner End -->     <!-- Topbar Start -->          <!-- Contact/Social Bar - Visible on ALL screens -->     <div class="container-fluid bg-primary px-3 px-lg-5 py-2">         <div class="row gx-0 align-items-center">             <!-- Contact Info - Stacks vertically on mobile -->             <div class="col-lg-6 text-center text-lg-start mb-3 mb-lg-0">                 <div class="d-flex flex-column flex-lg-row flex-lg-wrap justify-content-center justify-content-lg-start gap-2 gap-lg-3">                         <a href="mailto:info@globalimmigrationservices.co.uk" class="text-white text-nowrap">                             <i class="fas fa-envelope text-secondary me-2"></i>info@globalimmigrationservices.co.uk                         </a>                         <a href="tel:+447397954911" class="text-white text-nowrap">                             <i class="fas fa-phone-alt text-secondary me-2"></i>&#x2B;447397954911                         </a>                 </div>             </div>              <!-- Social Icons - Centered on all screens -->             <div class="col-lg-3 mb-3 mb-lg-0">                 <div class="d-flex justify-content-center flex-wrap gap-2">                         <a class="btn btn-sm btn-outline-light btn-square rounded-circle" href="https://www.instagram.com/glob.alimmigrationservices/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">         <i class="fab fa-instagram text-secondary"></i>     </a>                  </div>             </div>              <!-- Contact Link - Right-aligned on desktop -->             <div class="col-lg-3 text-center text-lg-end">                 <a class="btn btn-sm btn-outline-light" href="#site-footer">                     <span class="d-none d-lg-inline">Contact Us</span>                     <span class="d-inline d-lg-none">Contact</span>                 </a>             </div>         </div>     </div>      <!-- Topbar End -->     <!-- Navbar & Hero Start -->     <div class="container-fluid nav-bar p-0">         <nav class="navbar navbar-expand-lg navbar-light bg-white px-4 px-lg-5 py-3 py-lg-0">             <a class="navbar-brand p-0" href="https://www.globalimmigrationservices.co.uk/">                 <h1 class="display-6 text-secondary m-0">                     <img src="https://www.globalimmigrationservices.co.uk/img/brand-logo.png" class="img-fluid" alt="">                     <span class="d-none d-md-inline" style="color:#003a66">Global Immigration Services</span>                     <span class="d-md-none" style="font-size:55%">Global Immigration</span> <!-- Shorter text for mobile -->                 </h1>             </a>             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">                 <span class="fa fa-bars"></span>             </button>             <div class="collapse navbar-collapse" id="navbarCollapse">                 <div class="navbar-nav ms-auto py-0">                     <a class="nav-item nav-link active" href="https://www.globalimmigrationservices.co.uk/">Home</a>                                                                                    <a class="nav-item nav-link " href="#site-footer">Contact</a>                 </div>                     <div>                                              </div>             </div>         </nav>     </div>     <!-- Navbar & Hero End -->      <div class="">         <main class="">             <!-- Carousel Start --> <div class="carousel-header">     <div id="carouselId" class="carousel slide" data-bs-ride="carousel">         <ol class="carousel-indicators">             <li data-bs-target="#carouselId" data-bs-slide-to="0" class="active"></li>             <li data-bs-target="#carouselId" data-bs-slide-to="1"></li>         </ol>         <div class="carousel-inner" role="listbox">             <div class="carousel-item active">                 <img src="https://www.globalimmigrationservices.co.uk/img/carousel-1.jpg" class="img-fluid" alt="Image">                 <div class="carousel-caption">                     <div class="text-center p-4" style="max-width: 900px;">                         <h4 class="text-white text-uppercase fw-bold mb-3 mb-md-4 wow fadeInUp" data-wow-delay="0.1s">Solution For All Type Of Visas</h4>                         <h1 class="display-1 text-capitalize text-white mb-3 mb-md-4 wow fadeInUp" data-wow-delay="0.3s">Start Your UK Immigration Journey with Confidence</h1>                         <p class="text-white mb-4 mb-md-5 fs-5 wow fadeInUp" data-wow-delay="0.5s">                             Start your application today and take the first step toward a brighter future! Your journey begins here fast, easy, and stress-free immigration solutions                         </p>                         <a class="btn btn-primary border-secondary rounded-pill text-white py-3 px-5 wow fadeInUp" data-wow-delay="0.7s" href="https://www.globalimmigrationservices.co.uk/About">More Details</a>                     </div>                 </div>             </div>             <div class="carousel-item">                 <img src="https://www.globalimmigrationservices.co.uk/img/carousel-2.jpg" class="img-fluid" alt="Image">                 <div class="carousel-caption">                     <div class="text-center p-4" style="max-width: 900px;">                         <h5 class="text-white text-uppercase fw-bold mb-3 mb-md-4 wow fadeInUp" data-wow-delay="0.1s">Advice and Support for a Range of UK Visa Applications</h5>                         <h1 class="display-1 text-capitalize text-white mb-3 mb-md-4 wow fadeInUp" data-wow-delay="0.3s">Reliable Immigration Support for Your UK Visa Needs</h1>                         <p class="text-white mb-4 mb-md-5 fs-5 wow fadeInUp" data-wow-delay="0.5s">                             Expert guidance for 30+ visa categories, including Student, Work, Business, and PR visas. Fast, transparent, and stress-free approvals.                         </p>                         <a class="btn btn-primary border-secondary rounded-pill text-white py-3 px-5 wow fadeInUp" data-wow-delay="0.7s" href="">More Details</a>                     </div>                 </div>             </div>         </div>         <button class="carousel-control-prev" type="button" data-bs-target="#carouselId" data-bs-slide="prev">             <span class="carousel-control-prev-icon bg-secondary wow fadeInLeft" data-wow-delay="0.2s" aria-hidden="false"></span>             <span class="visually-hidden-focusable">Previous</span>         </button>         <button class="carousel-control-next" type="button" data-bs-target="#carouselId" data-bs-slide="next">             <span class="carousel-control-next-icon bg-secondary wow fadeInRight" data-wow-delay="0.2s" aria-hidden="false"></span>             <span class="visually-hidden-focusable">Next</span>         </button>     </div> </div> <!-- Carousel End --> <!-- Modal Search Start --> <div class="modal fade" id="searchModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">     <div class="modal-dialog modal-fullscreen">         <div class="modal-content rounded-0">             <div class="modal-header">                 <h4 class="modal-title text-secondary mb-0" id="exampleModalLabel">Search by keyword</h4>                 <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>             </div>             <div class="modal-body d-flex align-items-center">                 <div class="input-group w-75 mx-auto d-flex">                     <input type="search" class="form-control p-3" placeholder="keywords" aria-describedby="search-icon-1">                     <span id="search-icon-1" class="input-group-text p-3"><i class="fa fa-search"></i></span>                 </div>             </div>         </div>     </div> </div> <!-- Modal Search End --> <!-- About Start --> <div class="container-fluid py-5">     <div class="container py-5">         <div class="row g-5">             <div class="col-xl-5 wow fadeInLeft" data-wow-delay="0.1s">                 <div class="bg-light rounded">                     <img src="https://www.globalimmigrationservices.co.uk/img/about-2.png" class="img-fluid w-100" style="margin-bottom: -7px;" alt="Image">                     <img src="https://www.globalimmigrationservices.co.uk/img/about-3.jpg" class="img-fluid w-100 border-bottom border-5 border-primary" style="border-top-right-radius: 300px; border-top-left-radius: 300px;" alt="Image">                 </div>             </div>             <div class="col-xl-7 wow fadeInRight" data-wow-delay="0.3s">                 <h5 class="sub-title pe-3">About the company</h5>                 <h1 class="display-5 mb-4">Specialising in UK immigration support with a focus on transparency and results</h1>                 <p class="mb-4" style="text-align:justify">                     At Global Immigration Services, we have a dedicated team of professionals who are are committed to guiding individuals and families through the complex landscape of UK immigration law. With years of experience and a deep understanding of the legal system, we provide expert advice and tailored solutions for a wide range of immigration matters.                     Our team handles all types of UK immigration Services including Immigration Bails.<br />                     In addition to immigration, we also offer legal support in family law, divorce, and criminal law. Whether you are facing a sensitive family matter or require robust legal representation, our dedicated professionals are here to protect your rights and achieve the best possible outcome.                     At Global Immigration Services, our mission is simple: to deliver honest, effective, and compassionate legal support to every client offering very competitive rates.                 </p>                 <div class="row gy-4 align-items-center">                     <div class="col-12 col-sm-6 d-flex align-items-center">                         <i class="fas fa-map-marked-alt fa-3x text-secondary"></i>                         <h5 class="ms-4">Best Immigration Resources</h5>                     </div>                     <div class="col-12 col-sm-6 d-flex align-items-center">                         <i class="fas fa-passport fa-3x text-secondary"></i>                         <h5 class="ms-4">Return Visas Availabile</h5>                     </div>                     <div class="col-4 col-md-3">                         <div class="bg-light text-center rounded p-3">                             <div class="mb-2">                                 <i class="fas fa-ticket-alt fa-4x text-primary"></i>                             </div>                             <h1 class="display-5 fw-bold mb-2">20</h1>                             <p class="text-muted mb-0">Years of Experience</p>                         </div>                     </div>                     <div class="col-8 col-md-9">                         <div class="mb-5">                             <p class="text-primary h6 mb-3"><i class="fa fa-check-circle text-secondary me-2"></i> Offer 100 % Genuine Assistance</p>                             <p class="text-primary h6 mb-3"><i class="fa fa-check-circle text-secondary me-2"></i> It’s Faster & Reliable Execution</p>                             <p class="text-primary h6 mb-3"><i class="fa fa-check-circle text-secondary me-2"></i> Accurate & Expert Advice</p>                         </div>                     </div>                 </div>             </div>         </div>     </div> </div> <!-- About End --> <!-- Counter Facts Start --> <div class="container-fluid counter-facts py-5">     <div class="container py-5">         <div class="row g-4">             <div class="col-12 col-sm-6 col-md-6 col-xl-3 wow fadeInUp" data-wow-delay="0.1s">                 <div class="counter">                     <div class="counter-icon">                         <i class="fas fa-passport"></i>                     </div>                     <div class="counter-content">                         <h3>Visa Categories</h3>                         <div class="d-flex align-items-center justify-content-center">                             <span class="counter-value" data-toggle="counter-up">20</span>                             <h4 class="text-secondary mb-0" style="font-weight: 600; font-size: 25px;">+</h4>                         </div>                     </div>                 </div>             </div>             <div class="col-12 col-sm-6 col-md-6 col-xl-3 wow fadeInUp" data-wow-delay="0.3s">                 <div class="counter">                     <div class="counter-icon">                         <i class="fas fa-users"></i>                     </div>                     <div class="counter-content">                         <h3>Team Members</h3>                         <div class="d-flex align-items-center justify-content-center">                             <span class="counter-value" data-toggle="counter-up">10</span>                             <h4 class="text-secondary mb-0" style="font-weight: 600; font-size: 25px;">+</h4>                         </div>                     </div>                 </div>             </div>             <div class="col-12 col-sm-6 col-md-6 col-xl-3 wow fadeInUp" data-wow-delay="0.5s">                 <div class="counter">                     <div class="counter-icon">                         <i class="fas fa-user-check"></i>                     </div>                     <div class="counter-content">                         <h3>Visa Process</h3>                         <div class="d-flex align-items-center justify-content-center">                             <span class="counter-value" data-toggle="counter-up">4.9</span>                             <h4 class="text-secondary mb-0" style="font-weight: 600; font-size: 25px;">K</h4>                         </div>                     </div>                 </div>             </div>             <div class="col-12 col-sm-6 col-md-6 col-xl-3 wow fadeInUp" data-wow-delay="0.7s">                 <div class="counter">                     <div class="counter-icon">                         <i class="fas fa-handshake"></i>                     </div>                     <div class="counter-content">                         <h3>Success Rates</h3>                         <div class="d-flex align-items-center justify-content-center">                             <span class="counter-value" data-toggle="counter-up">98</span>                             <h4 class="text-secondary mb-0" style="font-weight: 600; font-size: 25px;">%</h4>                         </div>                     </div>                 </div>             </div>         </div>     </div> </div> <!-- Counter Facts End --> <!-- Services Start --> <div class="container-fluid service overflow-hidden pt-5">     <div class="container py-5">         <div class="section-title text-center mb-5 wow fadeInUp" data-wow-delay="0.1s">             <div class="sub-style">                 <h5 class="sub-title text-primary px-3">Visa Categories</h5>             </div>             <h1 class="display-5 mb-4">Your pathway to new life</h1>             <p class="mb-0">We turn complex immigration processes into simple, successful journeys. With decades of expertise, our team guides you through every visa category - from work permits to permanent residency - ensuring the highest approval rates and personalized support at every step.</p>         </div>         <div class="row g-4">             <div class="col-lg-6 col-xl-4 wow fadeInUp" data-wow-delay="0.1s">                 <div class="service-item">                     <div class="service-inner">                         <div class="service-img">                             <img src="https://www.globalimmigrationservices.co.uk/img/service-4.jpg" class="img-fluid w-100 rounded" alt="Image">                         </div>                         <div class="service-title">                             <div class="service-title-name">                                 <div class="bg-primary text-center rounded p-3 mx-5 mb-4">                                     <a href="https://www.globalimmigrationservices.co.uk/#" class="h4 text-white mb-0">Immigration</a>                                 </div>                                 <a class="btn bg-light text-secondary rounded-pill py-3 px-5 mb-4" href="https://www.globalimmigrationservices.co.uk/Service/Immigration">Explore More</a>                             </div>                             <div class="service-content pb-4">                                 <a href="https://www.globalimmigrationservices.co.uk/#"><h4 class="text-white mb-4 py-3">Immigration</h4></a>                                 <div class="px-4">                                     <p class="mb-4">We provide expert guidance and support for a wide range of visa and immigration services</p>                                     <a class="btn btn-primary border-secondary rounded-pill py-3 px-5" href="https://www.globalimmigrationservices.co.uk/Service/Immigration">Explore More</a>                                 </div>                             </div>                         </div>                     </div>                 </div>             </div>             <div class="col-lg-6 col-xl-4 wow fadeInUp" data-wow-delay="0.1s">                 <div class="service-item">                     <div class="service-inner">                         <div class="service-img">                             <img src="https://www.globalimmigrationservices.co.uk/img/service-2.jpg" class="img-fluid w-100 rounded" alt="Image">                         </div>                         <div class="service-title">                             <div class="service-title-name">                                 <div class="bg-primary text-center rounded p-3 mx-5 mb-4">                                     <a href="https://www.globalimmigrationservices.co.uk/#" class="h4 text-white mb-0">Family Law</a>                                 </div>                                 <a class="btn bg-light text-secondary rounded-pill py-3 px-5 mb-4" href="https://www.globalimmigrationservices.co.uk/Service/Familylaw">Explore More</a>                             </div>                             <div class="service-content pb-4">                                 <a href="https://www.globalimmigrationservices.co.uk/#"><h4 class="text-white mb-4 py-3">Family Law</h4></a>                                 <div class="px-4">                                     <p class="mb-4">We provide expert guidance and support for a wide range of visa and immigration services</p>                                     <a class="btn btn-primary border-secondary rounded-pill py-3 px-5" href="https://www.globalimmigrationservices.co.uk/Service/Familylaw">Explore More</a>                                 </div>                             </div>                         </div>                     </div>                 </div>             </div>                 <div class="col-lg-6 col-xl-4 wow fadeInUp" data-wow-delay="0.3s">                     <div class="service-item">                         <div class="service-inner">                             <div class="service-img">                                 <img src="https://www.globalimmigrationservices.co.uk/img/service-1.jpg" class="img-fluid w-100 rounded" alt="Image">                             </div>                             <div class="service-title">                                 <div class="service-title-name">                                     <div class="bg-primary text-center rounded p-3 mx-5 mb-4">                                         <a href="https://www.globalimmigrationservices.co.uk/#" class="h4 text-white mb-0">Job Visa</a>                                     </div>                                     <a class="btn bg-light text-secondary rounded-pill py-3 px-5 mb-4" href="https://www.globalimmigrationservices.co.uk/#">Explore More</a>                                 </div>                                 <div class="service-content pb-4">                                     <a href="https://www.globalimmigrationservices.co.uk/#"><h4 class="text-white mb-4 py-3">Job Visa</h4></a>                                     <div class="px-4">                                         <p class="mb-4">Trusted job visa services for employers and employees smooth approvals, fewer delays.</p>                                         <a class="btn btn-primary border-secondary rounded-pill py-3 px-5" href="https://www.globalimmigrationservices.co.uk/Home/Details/8">Explore More</a>                                     </div>                                 </div>                             </div>                         </div>                     </div>                 </div>                 <div class="col-lg-6 col-xl-4 wow fadeInUp" data-wow-delay="0.3s">                     <div class="service-item">                         <div class="service-inner">                             <div class="service-img">                                 <img src="https://www.globalimmigrationservices.co.uk/img/service-2.jpg" class="img-fluid w-100 rounded" alt="Image">                             </div>                             <div class="service-title">                                 <div class="service-title-name">                                     <div class="bg-primary text-center rounded p-3 mx-5 mb-4">                                         <a href="https://www.globalimmigrationservices.co.uk/#" class="h4 text-white mb-0">Business Visa</a>                                     </div>                                     <a class="btn bg-light text-secondary rounded-pill py-3 px-5 mb-4" href="https://www.globalimmigrationservices.co.uk/#">Explore More</a>                                 </div>                                 <div class="service-content pb-4">                                     <a href="https://www.globalimmigrationservices.co.uk/#"><h4 class="text-white mb-4 py-3">Business Visa</h4></a>                                     <div class="px-4">                                         <p class="mb-4">Comprehensive solutions for business travelers and entrepreneurs</p>                                         <a class="btn btn-primary border-secondary rounded-pill py-3 px-5" href="https://www.globalimmigrationservices.co.uk/Home/Details/9">Explore More</a>                                     </div>                                 </div>                             </div>                         </div>                     </div>                 </div>                 <div class="col-lg-6 col-xl-4 wow fadeInUp" data-wow-delay="0.3s">                     <div class="service-item">                         <div class="service-inner">                             <div class="service-img">                                 <img src="https://www.globalimmigrationservices.co.uk/img/service-3.jpg" class="img-fluid w-100 rounded" alt="Image">                             </div>                             <div class="service-title">                                 <div class="service-title-name">                                     <div class="bg-primary text-center rounded p-3 mx-5 mb-4">                                         <a href="https://www.globalimmigrationservices.co.uk/#" class="h4 text-white mb-0">Diplomatic Visa</a>                                     </div>                                     <a class="btn bg-light text-secondary rounded-pill py-3 px-5 mb-4" href="https://www.globalimmigrationservices.co.uk/#">Explore More</a>                                 </div>                                 <div class="service-content pb-4">                                     <a href="https://www.globalimmigrationservices.co.uk/#"><h4 class="text-white mb-4 py-3">Diplomatic Visa</h4></a>                                     <div class="px-4">                                         <p class="mb-4">Specialized services for government officials and diplomats</p>                                         <a class="btn btn-primary border-secondary rounded-pill py-3 px-5" href="https://www.globalimmigrationservices.co.uk/Home/Details/10">Explore More</a>                                     </div>                                 </div>                             </div>                         </div>                     </div>                 </div>                 <div class="col-lg-6 col-xl-4 wow fadeInUp" data-wow-delay="0.3s">                     <div class="service-item">                         <div class="service-inner">                             <div class="service-img">                                 <img src="https://www.globalimmigrationservices.co.uk/img/service-4.jpg" class="img-fluid w-100 rounded" alt="Image">                             </div>                             <div class="service-title">                                 <div class="service-title-name">                                     <div class="bg-primary text-center rounded p-3 mx-5 mb-4">                                         <a href="https://www.globalimmigrationservices.co.uk/#" class="h4 text-white mb-0">Students Visa</a>                                     </div>                                     <a class="btn bg-light text-secondary rounded-pill py-3 px-5 mb-4" href="https://www.globalimmigrationservices.co.uk/#">Explore More</a>                                 </div>                                 <div class="service-content pb-4">                                     <a href="https://www.globalimmigrationservices.co.uk/#"><h4 class="text-white mb-4 py-3">Students Visa</h4></a>                                     <div class="px-4">                                         <p class="mb-4">Support for international students pursuing education abroad</p>                                         <a class="btn btn-primary border-secondary rounded-pill py-3 px-5" href="https://www.globalimmigrationservices.co.uk/Home/Details/11">Explore More</a>                                     </div>                                 </div>                             </div>                         </div>                     </div>                 </div>                 <div class="col-lg-6 col-xl-4 wow fadeInUp" data-wow-delay="0.3s">                     <div class="service-item">                         <div class="service-inner">                             <div class="service-img">                                 <img src="https://www.globalimmigrationservices.co.uk/img/service-1.jpg" class="img-fluid w-100 rounded" alt="Image">                             </div>                             <div class="service-title">                                 <div class="service-title-name">                                     <div class="bg-primary text-center rounded p-3 mx-5 mb-4">                                         <a href="https://www.globalimmigrationservices.co.uk/#" class="h4 text-white mb-0">Residence Visa</a>                                     </div>                                     <a class="btn bg-light text-secondary rounded-pill py-3 px-5 mb-4" href="https://www.globalimmigrationservices.co.uk/#">Explore More</a>                                 </div>                                 <div class="service-content pb-4">                                     <a href="https://www.globalimmigrationservices.co.uk/#"><h4 class="text-white mb-4 py-3">Residence Visa</h4></a>                                     <div class="px-4">                                         <p class="mb-4">Pathway to permanent residency in your desired country</p>                                         <a class="btn btn-primary border-secondary rounded-pill py-3 px-5" href="https://www.globalimmigrationservices.co.uk/Home/Details/12">Explore More</a>                                     </div>                                 </div>                             </div>                         </div>                     </div>                 </div>                 <div class="col-lg-6 col-xl-4 wow fadeInUp" data-wow-delay="0.3s">                     <div class="service-item">                         <div class="service-inner">                             <div class="service-img">                                 <img src="https://www.globalimmigrationservices.co.uk/img/service-2.jpg" class="img-fluid w-100 rounded" alt="Image">                             </div>                             <div class="service-title">                                 <div class="service-title-name">                                     <div class="bg-primary text-center rounded p-3 mx-5 mb-4">                                         <a href="https://www.globalimmigrationservices.co.uk/#" class="h4 text-white mb-0">Tourist Visa</a>                                     </div>                                     <a class="btn bg-light text-secondary rounded-pill py-3 px-5 mb-4" href="https://www.globalimmigrationservices.co.uk/#">Explore More</a>                                 </div>                                 <div class="service-content pb-4">                                     <a href="https://www.globalimmigrationservices.co.uk/#"><h4 class="text-white mb-4 py-3">Tourist Visa</h4></a>                                     <div class="px-4">                                         <p class="mb-4">Hassle-free travel documentation for vacationers</p>                                         <a class="btn btn-primary border-secondary rounded-pill py-3 px-5" href="https://www.globalimmigrationservices.co.uk/Home/Details/13">Explore More</a>                                     </div>                                 </div>                             </div>                         </div>                     </div>                 </div>         </div>     </div> </div> <!-- Services End --> <!-- Features Start --> <div class="container-fluid features overflow-hidden py-5">     <div class="container">         <div class="section-title text-center mb-5 wow fadeInUp" data-wow-delay="0.1s">             <div class="sub-style">                 <h5 class="sub-title text-primary px-3">Why Choose Us</h5>             </div>             <h1 class="display-5 mb-4">Our services are personalised to reflect the unique circumstances of every client</h1>             <p class="mb-0">We take the time to understand your specific visa needs, ensuring tailored solutions for faster, stress free approvals. With years of expertise and a proven track record, we guide you through every step so you can focus on your journey ahead.</p>         </div>         <div class="row g-4 justify-content-center text-center">             <div class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp" data-wow-delay="0.1s">                 <div class="feature-item text-center p-4">                     <div class="feature-icon p-3 mb-4">                         <i class="fas fa-dollar-sign fa-4x text-primary"></i>                     </div>                     <div class="feature-content d-flex flex-column">                         <h5 class="mb-3">Cost-Effective</h5>                         <p class="mb-3">Expert immigration guidance at budget-friendly prices. Streamlined processes to save you time and money!</p>                     </div>                 </div>             </div>             <div class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp" data-wow-delay="0.3s">                 <div class="feature-item text-center p-4">                     <div class="feature-icon p-3 mb-4">                         <i class="fab fa-cc-visa fa-4x text-primary"></i>                     </div>                     <div class="feature-content d-flex flex-column">                         <h5 class="mb-3">Visa Assistance</h5>                         <p class="mb-3">Expert visa support for smooth approvals hassle free process, trusted guidance!</p>                     </div>                 </div>             </div>             <div class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp" data-wow-delay="0.5s">                 <div class="feature-item text-center p-4">                     <div class="feature-icon p-3 mb-4">                         <i class="fas fa-atlas fa-4x text-primary"></i>                     </div>                     <div class="feature-content d-flex flex-column">                         <h5 class="mb-3">Faster Processing</h5>                         <p class="mb-3">Skip the wait with our speedy processing get your visa faster with expert help!</p>                     </div>                 </div>             </div>             <div class="col-md-6 col-lg-6 col-xl-3 wow fadeInUp" data-wow-delay="0.7s">                 <div class="feature-item text-center p-4">                     <div class="feature-icon p-3 mb-4">                         <i class="fas fa-users fa-4x text-primary"></i>                     </div>                     <div class="feature-content d-flex flex-column">                         <h5 class="mb-3">Direct Interviews Assistance</h5>                         <p class="mb-3">Expert preparation & scheduling for visa interviews ace your appointment with confidence!</p>                     </div>                 </div>             </div>         </div>     </div> </div> <!-- Features End --> <!-- Countries We Offer Start --> <div class="container-fluid country overflow-hidden py-5">     <div class="container">         <div class="section-title text-center wow fadeInUp" data-wow-delay="0.1s" style="margin-bottom: 70px;">             <div class="sub-style">                 <h5 class="sub-title text-primary px-3">COUNTRIES WE OFFER</h5>             </div>             <h1 class="display-5 mb-4">Immigration & visa services following Countries</h1>             <p class="mb-0">We specialize in visa and immigration services for 10+ countries across Europe, North America, Asia, and the Middle East. From work permits to student visas, we cover all your international relocation needs.</p>         </div>         <div class="row g-4 text-center">             <div class="col-lg-6 col-xl-3 mb-5 mb-xl-0 wow fadeInUp" data-wow-delay="0.1s">                 <div class="country-item">                     <div class="rounded overflow-hidden">                         <img src="https://www.globalimmigrationservices.co.uk/img/country-1.jpg" class="img-fluid w-100 rounded" alt="Image">                     </div>                     <div class="country-flag">                         <img src="https://www.globalimmigrationservices.co.uk/img/iran.jpg" class="img-fluid rounded-circle" alt="Image">                     </div>                     <div class="country-name">                         <a href="https://www.globalimmigrationservices.co.uk/#" class="text-white fs-4">Iran</a>                     </div>                 </div>             </div>             <div class="col-lg-6 col-xl-3 mb-5 mb-xl-0 wow fadeInUp" data-wow-delay="0.1s">                 <div class="country-item">                     <div class="rounded overflow-hidden">                         <img src="https://www.globalimmigrationservices.co.uk/img/country-pak.jpg" class="img-fluid w-100 rounded" alt="Image">                     </div>                     <div class="country-flag">                         <img src="https://www.globalimmigrationservices.co.uk/img/pakistan.jpg" class="img-fluid rounded-circle" alt="Image">                     </div>                     <div class="country-name">                         <a href="https://www.globalimmigrationservices.co.uk/#" class="text-white fs-4">Pakistan</a>                     </div>                 </div>             </div>             <div class="col-lg-6 col-xl-3 mb-5 mb-xl-0 wow fadeInUp" data-wow-delay="0.1s">                 <div class="country-item">                     <div class="rounded overflow-hidden">                         <img src="https://www.globalimmigrationservices.co.uk/img/country-afg.png" class="img-fluid w-100 rounded" alt="Image">                     </div>                     <div class="country-flag">                         <img src="https://www.globalimmigrationservices.co.uk/img/Afghanistan.png" class="img-fluid rounded-circle" alt="Image">                     </div>                     <div class="country-name">                         <a href="https://www.globalimmigrationservices.co.uk/#" class="text-white fs-4">Afghanistan</a>                     </div>                 </div>             </div>             <div class="col-lg-6 col-xl-3 mb-5 mb-xl-0 wow fadeInUp" data-wow-delay="0.3s">                 <div class="country-item">                     <div class="rounded overflow-hidden">                         <img src="https://www.globalimmigrationservices.co.uk/img/country-2.jpg" class="img-fluid w-100 rounded" alt="Image">                     </div>                     <div class="country-flag">                         <img src="https://www.globalimmigrationservices.co.uk/img/india.jpg" class="img-fluid rounded-circle" alt="Image">                     </div>                     <div class="country-name">                         <a href="https://www.globalimmigrationservices.co.uk/#" class="text-white fs-4">India</a>                     </div>                 </div>             </div>             <div class="col-lg-6 col-xl-3 mb-5 mb-xl-0 wow fadeInUp" data-wow-delay="0.5s">                 <div class="country-item">                     <div class="rounded overflow-hidden">                         <img src="https://www.globalimmigrationservices.co.uk/img/country-3.jpg" class="img-fluid w-100 rounded" alt="Image">                     </div>                     <div class="country-flag">                         <img src="https://www.globalimmigrationservices.co.uk/img/canada.jpg" class="img-fluid rounded-circle" alt="Image">                     </div>                     <div class="country-name">                         <a href="https://www.globalimmigrationservices.co.uk/#" class="text-white fs-4">Canada</a>                     </div>                 </div>             </div>             <div class="col-lg-6 col-xl-3 mb-5 mb-xl-0 wow fadeInUp" data-wow-delay="0.7s">                 <div class="country-item">                     <div class="rounded overflow-hidden">                         <img src="https://www.globalimmigrationservices.co.uk/img/country-4.jpg" class="img-fluid w-100 rounded" alt="Image">                     </div>                     <div class="country-flag">                         <img src="https://www.globalimmigrationservices.co.uk/img/europe%20union.png" class="img-fluid rounded-circle" alt="Image">                     </div>                     <div class="country-name">                         <a href="https://www.globalimmigrationservices.co.uk/#" class="text-white fs-4">Europe</a>                     </div>                 </div>             </div>             <div class="col-12">                 <a class="btn btn-primary border-secondary rounded-pill py-3 px-5 wow fadeInUp" data-wow-delay="0.1s" href="https://www.globalimmigrationservices.co.uk/About">More About Global Immigration</a>             </div>         </div>     </div> </div> <!-- Countries We Offer End --> <!-- Testimonial Start --> <div class="container-fluid testimonial overflow-hidden pb-5">     <div class="container py-5">         <div class="section-title text-center mb-5 wow fadeInUp" data-wow-delay="0.1s">             <div class="sub-style">                 <h5 class="sub-title text-primary px-3">OUR CLIENTS RIVIEWS</h5>             </div>             <h1 class="display-5 mb-4">Trusted by Our Clients</h1>             <p class="mb-0">Hearing directly from those we've helped tells our story best. Below, discover genuine experiences from clients who've navigated their visa journeys with us their successes reflect our commitment to excellence in every case we handle.</p>         </div>         <div class="owl-carousel testimonial-carousel wow zoomInDown" data-wow-delay="0.2s">             <div class="testimonial-item">                 <div class="testimonial-content p-4 mb-5">                     <p class="fs-5 mb-0">                         From visa rejection to approval in 8 weeks! Their legal team made the impossible happen.                     </p>                     <div class="d-flex justify-content-end">                         <i class="fas fa-star text-secondary"></i>                         <i class="fas fa-star text-secondary"></i>                         <i class="fas fa-star text-secondary"></i>                         <i class="fas fa-star text-secondary"></i>                         <i class="fas fa-star text-secondary"></i>                     </div>                 </div>                 <div class="d-flex">                     <div class="avatar-initials me-4" style="width: 100px; height: 100px;">                         <div class="avatar-initials rounded-circle d-flex align-items-center justify-content-center bg-primary text-white" style="width: 100px; height: 100px; font-size: 2rem; font-weight: bold;">                             AA                         </div>                     </div>                     <div class="my-auto">                         <h5>A. Ali</h5>                         <p class="mb-0">Skilled Worker Visa</p>                     </div>                 </div>             </div>             <div class="testimonial-item">                 <div class="testimonial-content p-4 mb-5">                     <p class="fs-5 mb-0">                         Sponsorship certificate approved in 3 weeks despite a complex case. Life-changing!                     </p>                     <div class="d-flex justify-content-end">                         <i class="fas fa-star text-secondary"></i>                         <i class="fas fa-star text-secondary"></i>                         <i class="fas fa-star text-secondary"></i>                         <i class="fas fa-star text-secondary"></i>                         <i class="fas fa-star text-secondary"></i>                     </div>                 </div>                 <div class="d-flex">                     <div class="avatar-initials me-4" style="width: 100px; height: 100px;">                         <div class="avatar-initials rounded-circle d-flex align-items-center justify-content-center bg-primary text-white" style="width: 100px; height: 100px; font-size: 2rem; font-weight: bold;">                             ZO                         </div>                     </div>                     <div class="my-auto">                         <h5>Z. Omer</h5>                         <p class="mb-0">Skilled Worker Visa</p>                     </div>                 </div>             </div>             <div class="testimonial-item">                 <div class="testimonial-content p-4 mb-5">                     <p class="fs-5 mb-0">                         Stress-free student visa process. Now studying at my dream university in UK.                     </p>                     <div class="d-flex justify-content-end">                         <i class="fas fa-star text-secondary"></i>                         <i class="fas fa-star text-secondary"></i>                         <i class="fas fa-star text-secondary"></i>                         <i class="fas fa-star text-secondary"></i>                         <i class="fas fa-star text-secondary"></i>                     </div>                 </div>                 <div class="d-flex">                     <div class="avatar-initials me-4" style="width: 100px; height: 100px;">                         <div class="avatar-initials rounded-circle d-flex align-items-center justify-content-center bg-primary text-white" style="width: 100px; height: 100px; font-size: 2rem; font-weight: bold;">                             MR                         </div>                     </div>                     <div class="my-auto">                         <h5>M. Raza</h5>                         <p class="mb-0">Student Visa</p>                     </div>                 </div>             </div>         </div>     </div> </div> <!-- Testimonial End -->          </main>     </div>      <!-- Footer Start --> <div class="container-fluid footer py-5 wow fadeIn" data-wow-delay="0.2s">     <div class="container py-5">         <div class="row g-5">             <div class="col-md-6 col-lg-6 col-xl-3">                 <div class="footer-item d-flex flex-column">                     <h4 class="text-secondary mb-4">Contact Info</h4>                     <a href=""><i class="fa fa-map-marker-alt me-2"></i> Harrow Wealdstone HA3 7HA</a>                     <a href="mailto:info@globalimmigrationservices.co.uk"><i class="fas fa-envelope me-2"></i> info@globalimmigrationservices.co.uk</a>                     <a href="tel:+447397954911"><i class="fas fa-phone me-2"></i> &#x2B;447397954911</a>                         <a href="tel:+447397954911"><i class="fas fa-phone me-2"></i> &#x2B;447397954911</a>                     <div class="d-flex align-items-center">                         <i class="fas fa-share fa-2x text-secondary me-2"></i>                             <a class="btn mx-1" href="https://www.instagram.com/glob.alimmigrationservices/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">         <i class="fab fa-instagram "></i>     </a>                      </div>                     <!-- IAA Registration Added Here -->                     <div class="mt-3 pt-3 border-top">                         <small class="text-white-50">                             <i class="fas fa-certificate me-1">Regulated by Immigration Advice Authority.</i> <br />IAA Registered: 0037955                         </small>                     </div>                 </div>             </div>             <div class="col-md-6 col-lg-6 col-xl-3">                 <div class="footer-item d-flex flex-column">                     <h4 class="text-secondary mb-4">Opening Time</h4>                     <div class="mb-3">                         <h6 class="text-muted mb-0">Monday - Thursday:</h6>                         <p class="text-white mb-0">09:00 AM to 06:00 PM</p>                     </div>                     <div class="mb-3">                         <h6 class="text-muted mb-0">Friday</h6>                         <p class="text-white mb-0">10:00 AM to 04:00 PM</p>                     </div>                     <div class="mb-3">                         <h6 class="text-muted mb-0">Saturday - Sunday</h6>                         <p class="text-white mb-0">Closed</p>                     </div>                 </div>             </div>             <div class="col-md-6 col-lg-6 col-xl-3">                 <div class="footer-item d-flex flex-column">                     <h4 class="text-secondary mb-4">Our Services</h4>                     <a href="https://www.globalimmigrationservices.co.uk/Service"><i class="fas fa-angle-right me-2"></i> Student Visa UK</a>                     <a href="https://www.globalimmigrationservices.co.uk/Service"><i class="fas fa-angle-right me-2"></i> Visit Visa</a>                     <a href="https://www.globalimmigrationservices.co.uk/Service"><i class="fas fa-angle-right me-2"></i> Work Visa</a>                     <a href="https://www.globalimmigrationservices.co.uk/Service"><i class="fas fa-angle-right me-2"></i> Business Visa</a>                 </div>             </div>         </div>     </div> </div> <!-- Footer End --> <!-- Copyright Start --> <div class="container-fluid copyright py-4">     <div class="container">         <div class="row g-4 align-items-center">             <div class="col-md-6 text-center text-md-start mb-md-0">                 <span class="text-white"><a href="https://www.globalimmigrationservices.co.uk/#" class="border-bottom text-white"><i class="fas fa-copyright text-light me-2"></i>Global Immigration Service</a>, All right reserved.</span>             </div>             <div class="col-md-6 text-center text-md-end text-white">                 <!-- IAA Registration Alternative Location -->                 <div class="mb-2">                     <small class="text-white-50">                         <i class="fas fa-certificate me-1">Regulated by Immigration Advice Authority.</i> <br /> IAA License: 0037955                     </small>                 </div>                 <!--/\*\*\* This template is free as long as you keep the below author's credit link/attribution link/backlink. \*\*\*/-->                 <!--/\*\*\* If you'd like to use the template without the below author's credit link/attribution link/backlink, \*\*\*/-->                 <!--/\*\*\* you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". \*\*\*/-->                 Designed By <a class="border-bottom text-white" href="https://www.linkedin.com/in/muhammadaffanraza/">Muhammad Affan Raza</a>             </div>         </div>     </div> </div> <!-- Copyright End -->      <!-- Back to Top -->     <a href="https://www.globalimmigrationservices.co.uk/#" class="btn btn-primary btn-lg-square back-to-top"><i class="fa fa-arrow-up"></i></a>       <!-- JavaScript Libraries -->     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>     <script src="https://www.globalimmigrationservices.co.uk/lib/wow/wow.min.js"></script>     <script src="https://www.globalimmigrationservices.co.uk/lib/easing/easing.min.js"></script>     <script src="https://www.globalimmigrationservices.co.uk/lib/waypoints/waypoints.min.js"></script>     <script src="https://www.globalimmigrationservices.co.uk/lib/counterup/counterup.min.js"></script>     <script src="https://www.globalimmigrationservices.co.uk/lib/owlcarousel/owl.carousel.min.js"></script>       <!-- Template Javascript -->     <script src="https://www.globalimmigrationservices.co.uk/js/main.js"></script>      
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/wowjs@1.1.3/dist/wow.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const spinner = document.getElementById('spinner');
+  if (spinner) setTimeout(() => spinner.classList.remove('show'), 300);
+
+  if (window.WOW) new WOW().init();
+
+  if (window.jQuery && jQuery.fn.owlCarousel) {
+    jQuery('.testimonial-carousel').owlCarousel({
+      autoplay:true, smartSpeed:1000, loop:true, margin:25,
+      dots:true, nav:true, responsive:{0:{items:1},768:{items:2},992:{items:3}}
+    });
+  }
+
+  document.querySelectorAll('.counter-value').forEach(el => {
+    const target = parseFloat(el.textContent);
+    if (!Number.isFinite(target)) return;
+    let start = 0, duration = 1200, startTime = null;
+    function tick(t) {
+      if (!startTime) startTime=t;
+      const p=Math.min((t-startTime)/duration,1);
+      el.textContent = Number.isInteger(target) ? Math.floor(target*p) : (target*p).toFixed(1);
+      if(p<1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  });
+});
+</script>
+
+
+<!-- WhatsApp Floating Sidebar -->
+<a href="https://wa.me/447397954911" target="_blank" rel="noopener noreferrer"
+   class="whatsapp-sidebar" aria-label="Chat with us on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span>WhatsApp</span>
+</a>
+
+<style>
+.whatsapp-sidebar {
+    position: fixed;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 13px 14px 13px 11px;
+    background: #25D366;
+    color: #fff !important;
+    text-decoration: none !important;
+    border-radius: 12px 0 0 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,.2);
+    font-weight: 600;
+    font-size: 14px;
+    transition: all .25s ease;
+}
+.whatsapp-sidebar i {
+    font-size: 24px;
+}
+.whatsapp-sidebar:hover {
+    padding-right: 20px;
+    color: #fff !important;
+    box-shadow: 0 6px 20px rgba(0,0,0,.28);
+}
+@media (max-width: 576px) {
+    .whatsapp-sidebar {
+        padding: 12px 11px;
+        border-radius: 10px 0 0 10px;
+    }
+    .whatsapp-sidebar span {
+        display: none;
+    }
+    .whatsapp-sidebar i {
+        font-size: 26px;
+    }
+}
+</style>
+
+</body> </html>   
